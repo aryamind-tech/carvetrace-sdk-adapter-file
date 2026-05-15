@@ -4,8 +4,7 @@
  */
 package io.carvetrace.sdk.adapter.file;
 
-import static org.junit.jupiter.api.Assertions.*;
-
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import io.carvetrace.protocol.event.CarveEvent;
 import io.carvetrace.protocol.event.EventHash;
 import java.io.IOException;
