@@ -13,11 +13,11 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
-package io.carvetrace.sdk.adapter.file;
+package com.carvetrace.sdk.adapter.file;
 
-import io.carvetrace.protocol.event.EventHash;
-import io.carvetrace.sdk.persistence.ChainHead;
-import io.carvetrace.sdk.persistence.ChainHeadStore;
+import com.carvetrace.protocol.event.EventHash;
+import com.carvetrace.sdk.persistence.ChainHead;
+import com.carvetrace.sdk.persistence.ChainHeadStore;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.ByteBuffer;

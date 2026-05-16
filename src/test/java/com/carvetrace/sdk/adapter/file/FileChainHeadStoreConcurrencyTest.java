@@ -2,11 +2,11 @@
  * Copyright (c) 2026 Aryamind SARL
  * Licensed under the Apache License, Version 2.0
  */
-package io.carvetrace.sdk.adapter.file;
+package com.carvetrace.sdk.adapter.file;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import io.carvetrace.protocol.event.EventHash;
-import io.carvetrace.sdk.persistence.ChainHead;
+import com.carvetrace.protocol.event.EventHash;
+import com.carvetrace.sdk.persistence.ChainHead;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.concurrent.CountDownLatch;

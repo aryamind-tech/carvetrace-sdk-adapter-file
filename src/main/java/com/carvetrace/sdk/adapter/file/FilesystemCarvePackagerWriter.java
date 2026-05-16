@@ -2,10 +2,10 @@
  * Copyright (c) 2026 Aryamind SARL
  * Licensed under the Apache License, Version 2.0
  */
-package io.carvetrace.sdk.adapter.file;
+package com.carvetrace.sdk.adapter.file;
 
-import io.carvetrace.protocol.event.CarveEvent;
-import io.carvetrace.sdk.adapter.EventSink;
+import com.carvetrace.protocol.event.CarveEvent;
+import com.carvetrace.sdk.adapter.EventSink;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.file.Files;
